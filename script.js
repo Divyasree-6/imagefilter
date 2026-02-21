@@ -1,24 +1,25 @@
 const images = [
-    { id: 1, title: 'Mountain Pass', date: 'Snet 1817', category: 'nature', url: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400' },
-    { id: 2, title: 'Mountain Pass', date: '38t 0.013', category: 'urban', url: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400' },
-    { id: 3, title: 'City Lights', date: 'R6w/:8 J 022', category: 'urban', url: 'https://images.unsplash.com/photo-1514565131-fce0801e5785?w=400' },
-    { id: 4, title: 'City Lights', date: 'Oen:t3 2024', category: 'urban', url: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400' },
-    { id: 5, title: 'Chuntct arahed', date: 'f:bev/ 2919 :27', category: 'abstract', url: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400' },
-    { id: 6, title: 'Cima Light', date: '39a:0 1946', category: 'abstract', url: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400' },
-    { id: 7, title: 'Meo maunfising', date: 'R6g:/19 1831', category: 'urban', url: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400' },
-    { id: 8, title: 'Cha and Wiant', date: 'f:biv 33 1074', category: 'nature', url: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400' },
-    { id: 9, title: 'Urban Skyline', date: 'Mar 15 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400' },
-    { id: 10, title: 'City Architecture', date: 'Apr 22 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400' },
-    { id: 11, title: 'Modern Building', date: 'May 10 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?w=400' },
-    { id: 12, title: 'Sky Tower', date: 'Jun 18 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?w=400' },
-    { id: 13, title: 'Forest Path', date: 'Jul 25 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400' },
-    { id: 14, title: 'Ocean Waves', date: 'Aug 30 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400' },
-    { id: 15, title: 'Abstract Art', date: 'Sep 12 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=400' },
-    { id: 16, title: 'Color Splash', date: 'Oct 05 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=400' }
+    { id: 1, title: 'Mountain Peak', date: 'Jan 15 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400' },
+    { id: 2, title: 'City Street', date: 'Feb 20 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400' },
+    { id: 3, title: 'City Lights', date: 'Mar 08 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1514565131-fce0801e5785?w=400' },
+    { id: 4, title: 'Night City', date: 'Mar 18 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400' },
+    { id: 5, title: 'Abstract Colors', date: 'Apr 05 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400' },
+    { id: 6, title: 'Color Waves', date: 'Apr 12 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400' },
+    { id: 7, title: 'Neon Lights', date: 'May 03 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400' },
+    { id: 8, title: 'Lake View', date: 'May 28 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400' },
+    { id: 9, title: 'Urban Skyline', date: 'Jun 15 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=400' },
+    { id: 10, title: 'City Architecture', date: 'Jul 22 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400' },
+    { id: 11, title: 'Modern Building', date: 'Aug 10 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?w=400' },
+    { id: 12, title: 'Sky Tower', date: 'Sep 18 2023', category: 'urban', url: 'https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?w=400' },
+    { id: 13, title: 'Forest Path', date: 'Oct 25 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400' },
+    { id: 14, title: 'Ocean Waves', date: 'Nov 30 2023', category: 'nature', url: 'https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400' },
+    { id: 15, title: 'Abstract Art', date: 'Dec 12 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=400' },
+    { id: 16, title: 'Color Splash', date: 'Dec 25 2023', category: 'abstract', url: 'https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=400' }
 ];
 
 let currentFilter = 'all';
 let favorites = new Set();
+let albums = [];
 let currentPage = 1;
 const itemsPerPage = 8;
 
@@ -28,7 +29,26 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function setupEventListeners() {
-    // Filter tabs
+    const searchInput = document.getElementById('searchInput');
+    const addFilterBtn = document.getElementById('addFilterBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            const filtered = images.filter(img => img.title.toLowerCase().includes(searchTerm));
+            renderGallery(filtered);
+        });
+    }
+
+    if (addFilterBtn) {
+        addFilterBtn.addEventListener('click', () => {
+            const newFilter = prompt('Enter filter name (nature, urban, abstract):');
+            if (newFilter) alert(`Filter "${newFilter}" added!`);
+        });
+    }
+
     document.querySelectorAll('.filter-tab').forEach(tab => {
         tab.addEventListener('click', (e) => {
             document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
@@ -39,80 +59,77 @@ function setupEventListeners() {
         });
     });
 
-    // Search
-    document.getElementById('searchInput').addEventListener('input', (e) => {
-        const searchTerm = e.target.value.toLowerCase();
-        const filtered = images.filter(img => 
-            img.title.toLowerCase().includes(searchTerm)
-        );
-        renderGallery(filtered);
-    });
-
-    // Add filter button
-    document.getElementById('addFilterBtn').addEventListener('click', () => {
-        const newFilter = prompt('Enter filter name (nature, urban, abstract):');
-        if (newFilter) {
-            alert(`Filter "${newFilter}" added!`);
-        }
-    });
-
-    // Remove filter tag
     document.querySelectorAll('.remove-filter').forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.target.closest('.filter-tag').remove();
-            currentFilter = 'all';
-            document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
-            document.querySelector('.filter-tab[data-filter="all"]').classList.add('active');
-            renderGallery();
         });
     });
 
-    // Pagination
-    document.getElementById('prevBtn').addEventListener('click', () => {
-        if (currentPage > 1) {
-            currentPage--;
-            renderGallery();
-        }
-    });
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            if (currentPage > 1) {
+                currentPage--;
+                renderGallery();
+                updatePagination();
+            }
+        });
+    }
 
-    document.getElementById('nextBtn').addEventListener('click', () => {
-        const totalPages = Math.ceil(getFilteredImages().length / itemsPerPage);
-        if (currentPage < totalPages) {
-            currentPage++;
-            renderGallery();
-        }
-    });
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            const totalPages = Math.ceil(getFilteredImages().length / itemsPerPage);
+            if (currentPage < totalPages) {
+                currentPage++;
+                renderGallery();
+                updatePagination();
+            }
+        });
+    }
 
     document.querySelectorAll('.page-btn:not(#prevBtn):not(#nextBtn)').forEach((btn, index) => {
         btn.addEventListener('click', () => {
             currentPage = index + 1;
-            document.querySelectorAll('.page-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            updatePagination();
             renderGallery();
         });
     });
 
-    // Sidebar items
     document.querySelectorAll('.sidebar-item').forEach(item => {
         item.addEventListener('click', (e) => {
             document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
             e.currentTarget.classList.add('active');
+            
+            const text = e.currentTarget.textContent.trim();
+            
+            if (text === 'Favorites') {
+                showFavorites();
+            } else if (text === 'My Albums') {
+                showAlbums();
+            } else if (text === 'Upload') {
+                handleUpload();
+            }
         });
     });
 }
 
 function getFilteredImages() {
-    if (currentFilter === 'all') {
-        return images;
-    }
+    if (currentFilter === 'all') return images;
     return images.filter(img => img.category === currentFilter);
+}
+
+function updatePagination() {
+    document.querySelectorAll('.page-btn').forEach(b => b.classList.remove('active'));
+    const pageButtons = document.querySelectorAll('.page-btn:not(#prevBtn):not(#nextBtn)');
+    if (pageButtons[currentPage - 1]) {
+        pageButtons[currentPage - 1].classList.add('active');
+    }
 }
 
 function renderGallery(customImages = null) {
     const gallery = document.getElementById('galleryGrid');
+    if (!gallery) return;
+
     const imagesToRender = customImages || getFilteredImages();
-    
-    // Pagination
     const startIndex = (currentPage - 1) * itemsPerPage;
     const endIndex = startIndex + itemsPerPage;
     const paginatedImages = imagesToRender.slice(startIndex, endIndex);
@@ -155,7 +172,10 @@ function renderGallery(customImages = null) {
         gallery.appendChild(card);
     });
     
-    // Add event listeners to new elements
+    attachCardListeners();
+}
+
+function attachCardListeners() {
     document.querySelectorAll('.like-btn').forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.stopPropagation();
@@ -175,7 +195,9 @@ function renderGallery(customImages = null) {
             e.stopPropagation();
             const id = parseInt(btn.dataset.id);
             const image = images.find(img => img.id === id);
-            alert(`Viewing: ${image.title}`);
+            if (image) {
+                alert(`Viewing: ${image.title}\nDate: ${image.date}\nCategory: ${image.category}`);
+            }
         });
     });
     
@@ -183,15 +205,61 @@ function renderGallery(customImages = null) {
         btn.addEventListener('click', (e) => {
             e.stopPropagation();
             const id = parseInt(btn.dataset.id);
-            const image = images.find(img => img.id === id);
-            alert(`Added "${image.title}" to album`);
+            if (!albums.includes(id)) {
+                albums.push(id);
+                alert(`Added to album!`);
+            } else {
+                alert('Already in album!');
+            }
         });
     });
     
     document.querySelectorAll('.image-card').forEach(card => {
         card.addEventListener('click', () => {
-            const img = card.querySelector('img');
-            window.open(img.src, '_blank');
+            const viewBtn = card.querySelector('.view-btn');
+            if (viewBtn) {
+                const id = parseInt(viewBtn.dataset.id);
+                const image = images.find(img => img.id === id);
+                if (image) {
+                    window.open(image.url, '_blank');
+                }
+            }
         });
     });
+}
+
+function showFavorites() {
+    if (favorites.size === 0) {
+        const gallery = document.getElementById('galleryGrid');
+        gallery.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:40px; color:#999;">No favorites yet! Click the heart icon on images to add them to favorites.</div>';
+        return;
+    }
+    const favoriteImages = images.filter(img => favorites.has(img.id));
+    currentPage = 1;
+    renderGallery(favoriteImages);
+}
+
+function showAlbums() {
+    if (albums.length === 0) {
+        const gallery = document.getElementById('galleryGrid');
+        gallery.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:40px; color:#999;">No albums yet! Click the + button on images to add them to albums.</div>';
+        return;
+    }
+    const albumImages = images.filter(img => albums.includes(img.id));
+    currentPage = 1;
+    renderGallery(albumImages);
+}
+
+function handleUpload() {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    input.multiple = true;
+    input.onchange = (e) => {
+        const files = e.target.files;
+        if (files.length > 0) {
+            alert(`Selected ${files.length} image(s) for upload!\n\nFiles: ${Array.from(files).map(f => f.name).join(', ')}`);
+        }
+    };
+    input.click();
 }
